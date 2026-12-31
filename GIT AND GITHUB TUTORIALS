@@ -31,3 +31,8 @@ git clone repositary_address(link)
 git push origin main
 git pull origin main
 git checkout commit id
+
+ls -listing
+pwd -pathway
+touch bpc.txt- new file create
+

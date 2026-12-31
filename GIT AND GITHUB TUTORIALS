@@ -30,3 +30,4 @@ git rebase main
 git clone repositary_address(link)
 git push origin main
 git pull origin main
+git checkout commit id
